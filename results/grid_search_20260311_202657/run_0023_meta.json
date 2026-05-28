@@ -1,0 +1,60 @@
+{
+  "run_id": 23,
+  "status": "ok",
+  "alpha": 0.2,
+  "epsilon_start": 0.5,
+  "epsilon_decay": 0.99995,
+  "episode_length": 300,
+  "n_episodes_tuning": 5000,
+  "n_eval_episodes": 10,
+  "n_eval_periods": 1500,
+  "beta": 0.96,
+  "r": 0.02,
+  "seed": 97,
+  "y_grid": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "Pi": [
+    [
+      0.8,
+      0.2,
+      0.0
+    ],
+    [
+      0.1,
+      0.8,
+      0.1
+    ],
+    [
+      0.0,
+      0.2,
+      0.8
+    ]
+  ],
+  "summary_metrics": {
+    "run_id": 23,
+    "status": "ok",
+    "alpha": 0.2,
+    "epsilon_start": 0.5,
+    "epsilon_decay": 0.99995,
+    "episode_length": 300,
+    "n_episodes_tuning": 5000,
+    "n_eval_episodes": 10,
+    "n_eval_periods": 1500,
+    "eval_avg_reward": -0.04522835985058175,
+    "eval_avg_reward_std": 0.032956533964784436,
+    "eval_avg_consumption": 1.0075906666666667,
+    "eval_avg_assets": 0.8858333333333335,
+    "eval_std_consumption": 0.35331537063482504,
+    "eval_std_assets": 0.731101821515087,
+    "eval_binding_share": 0.18273333333333333,
+    "eval_cons_income_vol_ratio": 1.0150653550961457,
+    "final_training_ma200": -0.23288647115819433,
+    "avg_state_visits": 6172.83950617284,
+    "min_state_visits": 13,
+    "feasible_sa_coverage": 0.2952702086940673,
+    "train_time_seconds": 71.46108508110046
+  }
+}
